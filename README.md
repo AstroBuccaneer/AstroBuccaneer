@@ -119,8 +119,6 @@ My long-term goal is to build technology that makes data platforms more secure, 
 
 ## 📂 Featured Projects
 
-## 📂 Featured Projects
-
 | Project | Status | Focus |
 |---|---|---|
 | 🎓 Master's Data Engineering Capstone | Completed | Data Engineering |
@@ -138,8 +136,6 @@ A satellite telemetry data engineering platform designed to ingest, validate, tr
 A project demonstrating applied data engineering concepts, pipeline development, data transformation, and data management.
 
 ---
-
-## Certifications & Learning
 
 ## Certifications & Professional Development
 
