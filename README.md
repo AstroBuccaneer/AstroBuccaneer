@@ -148,8 +148,8 @@ A project demonstrating applied data engineering concepts, pipeline development,
 - AWS Certified Data Engineer – Associate
 
 **🎯 Future Learning Goals**
-- AWS Certified Security – Specialty
 - SC-401 Microsoft Certified: Information Security Administrator Associate
+- AWS Certified Security – Specialty
 - SC-500 Microsoft Certified: Cloud and AI Security Engineer Associate
 - Terraform Associate
 - Microsoft Purview & Information Protection
